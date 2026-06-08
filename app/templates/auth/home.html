@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+
+{%block title%}JAKARTA HOSTEL MANAGEMENT SYSTEM | Home{%endblock%}
+ {% block content%}
+<section class="collage-slider">
+    <div class="collage-track">
+
+      
+        <div class="collage">
+            <img src="{{ url_for('static', filename='images/bg-2.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-1.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-2.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-3.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-4.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-5.jpg') }}">
+        </div>
+
+       
+        <div class="collage">
+            <img src="{{ url_for('static', filename='images/bg-2.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-1.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-2.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-3.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-4.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-5.jpg') }}">
+        </div>
+        
+        <div class="collage">
+            <img src="{{ url_for('static', filename='images/bg-2.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-1.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-2.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-3.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-4.jpg') }}">
+            <img src="{{ url_for('static', filename='images/gal-5.jpg') }}">
+        </div>
+
+    </div>
+
+    <div class="collage-text">
+        Campus Life • Hostel Events • Student Activities
+    </div>
+</section>
+
+
+
+<div class="same">
+    <main class="container">
+           <section class="welcome-section">
+                <h2>Welcome to Jakarta Hostel Management Portal</h2>
+
+           </section>
+       </main>
+   
+       <div class="foto">
+           <img src="{{url_for('static', filename = 'images/cit.jpg')}}" alt="">
+       </div>
+</div>
+
+        <section class="about-wrapper">
+        <div class="about-card">
+
+            <h2>About the System</h2>
+
+            <div class="about-content">
+
+                <div class="about-text">
+                    <p>
+                    The <strong>Jakarta Hostel Management System</strong> is a centralized web-based
+                    platform developed to efficiently manage and resolve hostel-related issues at the
+                    <strong>Jakarta</strong>.
+                    The system aims to improve communication between hostel residents and hostel
+                    authorities while ensuring transparency, accountability, and timely resolution
+                    of reported problems.
+                    </p>
+
+                <p>
+                    Jakarta is a premier educational institution dedicated to providing exceptional hostel facilities and comprehensive student support services. Our campus houses state-of-the-art residential infrastructure designed to foster academic excellence and personal growth among our diverse student population.
+                </p>
+
+                <p>
+                    The hostel management system plays a crucial role in maintaining the quality of campus life. From ensuring timely maintenance to addressing student concerns, our integrated digital platform enables seamless communication between residents and administrative staff. This modern approach ensures that every student receives the support they need to thrive academically and personally.
+                </p>
+
+                <p>
+                    Our comprehensive issuing and tracking system allows students to report problems quickly and monitor their resolution in real-time. With features including image uploads, priority categorization, and detailed progress updates, we guarantee a responsive and transparent process that values student feedback and ensures accountability at every step.
+                </p>
+
+                <p>
+                    Jakarta's commitment to student welfare extends beyond academics. Through continuous improvement of hostel facilities, adoption of technology, and responsive management practices, we create an environment where students can focus on their studies, build lasting friendships, and develop into responsible citizens.
+                </p>
+                </div>
+
+            </div>
+
+           
+            <div class="about-highlights">
+                <div class="highlight-box">
+                    <i class="fa-solid fa-eye"></i>
+                    <h4>Vision</h4>
+                    <p>
+                        To create a transparent, efficient, and student-friendly system for
+                        managing hostel-related issues at Jakarta.
+                    </p>
+                </div>
+
+                <div class="highlight-box">
+                    <i class="fa-solid fa-bullseye"></i>
+                    <h4>Objective</h4>
+                    <p>
+                        To provide a centralized digital platform for timely reporting,
+                        monitoring, and resolution of hostel complaints.
+                    </p>
+                </div>
+
+                <div class="highlight-box">
+                    <i class="fa-solid fa-thumbs-up"></i>
+                    <h4>Benefits</h4>
+                    <p>
+                        Faster issue resolution, improved communication, accountability, and
+                        enhanced hostel living experience for students.
+                    </p>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+ {%endblock%}
+
+
+<!-- Flash messages start -->
+<!-- {% with messages = get_flashed_messages(with_categories=True) %}
+    {% if messages %}
+        {% for category, message in messages %}
+            <div class="alert alert-{{ category }}">
+                {{ message }}
+            </div>
+        {% endfor %}
+    {% endif %}
+{% endwith %} -->
+<!-- Flash messages end -->

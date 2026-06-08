@@ -1,0 +1,69 @@
+{% extends "auth/register.html" %}
+
+{% block title %}
+login
+{%endblock%}
+
+
+{%block content%}
+<div class="register-main">
+
+        <div class="citklogo">
+           <img src="{{ url_for('static', filename = 'images/cit-logoo.png') }}" alt="">
+        </div>
+        <div class="register-box">
+            <div class="register2-box">
+                <h2>Welcome to Jakarta</h2>
+
+                <!-- Default Login Options -->
+                {% if default_users %}
+                <div class="default-login-options">
+                    <p class="demo-label">Quick Login (Demo Accounts):</p>
+                    {% for user in default_users %}
+                    <button type="button" class="demo-btn" onclick="fillLoginForm('{{ user.email }}', '{{ user.password }}')">
+                        {{ user.label }}
+                    </button>
+                    {% endfor %}
+                    <hr>
+                </div>
+                {% endif %}
+
+                <form method="POST">
+                    {{ form.hidden_tag()}}
+
+                    <div class="input-group">
+                        {{form.email(placeholder= 'Email', id='email-field')}}
+                            {%if form.email.errors %}
+                                {%for error in form.email.errors%}
+                                <p class="error-msg"> {{ error }}</p>
+                                {%endfor%}
+                            {%endif%}
+                    </div>
+
+                    <div class="input-group">
+                        {{ form.password(placeholder = 'Password', id='password-field')}}
+                    </div>
+                    <div class="remember-group">
+                        {{ form.remember(id="remember-me") }}
+                        {{ form.remember.label(for="remember-me") }}
+                </div>
+
+                     {{ form.submit(class="register-btn") }}
+                </form>
+        
+                <div class="account-link">
+                    <a href="{{ url_for('auth.register') }}">Didn't have an account? Sign up</a>
+            </div>
+
+            </div>
+        </div>
+    </div>
+
+<script>
+function fillLoginForm(email, password) {
+    document.getElementById('email-field').value = email;
+    document.getElementById('password-field').value = password;
+}
+</script>
+
+{%endblock%}

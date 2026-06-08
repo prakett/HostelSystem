@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{%block title%}JAKARTA HOSTEL MANAGEMENT SYSTEM | Hostel Wardens{%endblock%}
+
+{% block content %}
+
+<section class="warden-section">
+
+    <div class="section-title">
+        <h1>Hostel Wardens</h1>
+        <p>Jakarta</p>
+    </div>
+
+    <!-- WARDEN 1 -->
+    <div class="warden-card">
+        <div class="warden-img">
+            <img src="{{ url_for('static', filename='images/wardens/warden1.jpg') }}" alt="Dr. Vikas Malhotra">
+        </div>
+        <div class="warden-info">
+            <h2>Dr. Vikas Malhotra</h2>
+            <span> <strong>Gogotia Boys Hostel - Block A</strong></span>
+            <p>📞 9845123456</p>
+            <p>✉️ vikas.malhotra@jakarta.ac.in</p>
+        </div>
+    </div>
+
+    <!-- WARDEN 2 -->
+    <div class="warden-card">
+        <div class="warden-img">
+            <img src="{{ url_for('static', filename='images/wardens/warden1.jpg') }}" alt="Ms. Kavya Nair">
+        </div>
+        <div class="warden-info">
+            <h2>Ms. Kavya Nair</h2>
+            <span> <strong>Gogotia Boys Hostel - Block B</strong></span>
+            <p>📞 9876234567</p>
+            <p>✉️ kavya.nair@jakarta.ac.in</p>
+        </div>
+    </div>
+
+    <!-- WARDEN 3 -->
+    <div class="warden-card">
+        <div class="warden-img">
+            <img src="{{ url_for('static', filename='images/wardens/warden1.jpg') }}" alt="Prof. Ramesh Kumar">
+        </div>
+        <div class="warden-info">
+            <h2>Prof. Ramesh Kumar</h2>
+            <span> <strong>Gogotia Girls Hostel - Block A</strong></span>
+            <p>📞 9765345678</p>
+            <p>✉️ ramesh.kumar@jakarta.ac.in</p>
+        </div>
+    </div>
+
+    <!-- WARDEN 4 -->
+    <div class="warden-card">
+        <div class="warden-img">
+            <img src="{{ url_for('static', filename='images/wardens/warden1.jpg') }}" alt="Dr. Anita Sharma">
+        </div>
+        <div class="warden-info">
+            <h2>Dr. Anita Sharma</h2>
+            <span> <strong>Gogotia Girls Hostel - Block B</strong></span>
+            <p>📞 8765456789</p>
+            <p>✉️ anita.sharma@jakarta.ac.in</p>
+        </div>
+    </div>
+
+    <!-- WARDEN 5 -->
+    <div class="warden-card">
+        <div class="warden-img">
+            <img src="{{ url_for('static', filename='images/wardens/warden1.jpg') }}" alt="Mr. Sanjay Singh">
+        </div>
+        <div class="warden-info">
+            <h2>Mr. Sanjay Singh</h2>
+            <span> <strong>Chief Hostel Administrator</strong></span>
+            <p>📞 9123456789</p>
+            <p>✉️ sanjay.singh@jakarta.ac.in</p>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}
