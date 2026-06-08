@@ -1,19 +1,34 @@
-{% extends "auth/register.html" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Jakarta Hostel Management System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
 
-{% block title %}
-login
-{%endblock%}
-
-
-{%block content%}
-<div class="register-main">
-
-        <div class="citklogo">
-           <img src="{{ url_for('static', filename = 'images/cit-logoo.png') }}" alt="">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        <div class="flash-container">
+            {% for category, message in messages %}
+                <div class="flash flash-{{ category }}">
+                    {{ message }}
+                </div>
+            {% endfor %}
         </div>
+    {% endif %}
+    {% endwith %}
+
+    <div class="register-main">
+        <div class="citklogo">
+            <img src="{{ url_for('static', filename='images/cit-logoo.png') }}" alt="Jakarta Logo">
+        </div>
+
         <div class="register-box">
             <div class="register2-box">
-                <h2>Welcome to Jakarta</h2>
+                <h2>Welcome to Jakarta Hostel Management System</h2>
 
                 <!-- Default Login Options -->
                 {% if default_users %}
@@ -29,41 +44,43 @@ login
                 {% endif %}
 
                 <form method="POST">
-                    {{ form.hidden_tag()}}
+                    {{ form.hidden_tag() }}
 
                     <div class="input-group">
-                        {{form.email(placeholder= 'Email', id='email-field')}}
-                            {%if form.email.errors %}
-                                {%for error in form.email.errors%}
-                                <p class="error-msg"> {{ error }}</p>
-                                {%endfor%}
-                            {%endif%}
+                        {{ form.email(placeholder="Email", id="email-field") }}
+                        {% if form.email.errors %}
+                            {% for error in form.email.errors %}
+                                <p class="error-msg">{{ error }}</p>
+                            {% endfor %}
+                        {% endif %}
                     </div>
 
                     <div class="input-group">
-                        {{ form.password(placeholder = 'Password', id='password-field')}}
+                        {{ form.password(placeholder="Password", id="password-field") }}
                     </div>
+
                     <div class="remember-group">
                         {{ form.remember(id="remember-me") }}
                         {{ form.remember.label(for="remember-me") }}
-                </div>
+                    </div>
 
-                     {{ form.submit(class="register-btn") }}
+                    {{ form.submit(class="register-btn") }}
                 </form>
-        
+
                 <div class="account-link">
                     <a href="{{ url_for('auth.register') }}">Didn't have an account? Sign up</a>
-            </div>
-
+                </div>
             </div>
         </div>
     </div>
 
-<script>
-function fillLoginForm(email, password) {
-    document.getElementById('email-field').value = email;
-    document.getElementById('password-field').value = password;
-}
-</script>
+    <script>
+    function fillLoginForm(email, password) {
+        document.getElementById('email-field').value = email;
+        document.getElementById('password-field').value = password;
+    }
+    </script>
 
-{%endblock%}
+</body>
+</html>
+
